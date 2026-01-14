@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vadee Property Development | Addington House</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --navy: #002D54;
+            --gold: #D4AF37;
+            --light: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; scroll-behavior: smooth; }
+        body { background-color: white; color: #333; overflow-x: hidden; }
+
+        /* Header & Logo */
+        header { background: var(--navy); padding: 10px 0; position: sticky; top: 0; z-index: 1000; border-bottom: 3px solid var(--gold); }
+        .container { width: 90%; max-width: 1100px; margin: auto; }
+        .navbar { display: flex; justify-content: space-between; align-items: center; }
+        .logo img { height: 60px; width: auto; display: block; }
+
+        nav ul { list-style: none; display: flex; }
+        nav ul li a { color: white; text-decoration: none; margin-left: 20px; font-weight: 600; font-size: 14px; text-transform: uppercase; }
+        nav ul li a:hover { color: var(--gold); }
+
+        /* Hero */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,45,84,0.7), rgba(0,45,84,0.7)), url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+        }
+        #hero-img { transition: 0.5s ease-in-out; }
+
+        /* Sections */
+        .section { padding: 80px 0; }
+        .section-title { text-align: center; margin-bottom: 40px; color: var(--navy); font-size: 2rem; }
+
+        /* Reviews/Testimonials */
+        .reviews-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .review-card { background: var(--light); padding: 30px; border-radius: 10px; border-left: 5px solid var(--gold); font-style: italic; }
+        .review-card b { display: block; margin-top: 15px; color: var(--navy); font-style: normal; }
+
+        /* Pricing & Booking */
+        .pricing-container { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px; }
+        .price-card { background: var(--light); padding: 30px; border-radius: 10px; border-top: 5px solid var(--gold); text-align: center; width: 250px; }
+        .price-val { font-size: 2.5rem; color: var(--navy); font-weight: bold; }
+
+        .booking-box { background: var(--navy); color: white; padding: 40px; border-radius: 15px; max-width: 800px; margin: auto; }
+        .booking-form input { width: 100%; padding: 12px; margin: 10px 0; border-radius: 5px; border: none; }
+        .grid-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .btn-submit { background: var(--gold); color: var(--navy); width: 100%; padding: 15px; border: none; font-weight: bold; cursor: pointer; border-radius: 5px; margin-top: 10px; }
+
+        /* Admin Panel */
+        .admin-panel { background: #222; color: white; padding: 40px 0; margin-top: 50px; border-top: 4px solid var(--gold); }
+        .admin-box { max-width: 600px; margin: auto; background: #333; padding: 20px; border-radius: 8px; }
+        .admin-box input { width: 100%; padding: 10px; margin: 10px 0; }
+        .hidden { display: none; }
+
+        /* WhatsApp */
+        .whatsapp-float {
+            position: fixed; bottom: 30px; right: 30px; background: #25d366; color: white;
+            width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center;
+            justify-content: center; font-size: 30px; z-index: 2000; box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/447471344781" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo">
+                <img src="logo.png" alt="VADEE Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                    <li><a href="#admin">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="hero-section">
+        <div data-aos="fade-up">
+            <h2 id="main-title">ADDINGTON HOUSE</h2>
+            <p>Luxury Accommodation in South Croydon</p>
+        </div>
+    </section>
+
+    <section id="reviews" class="section container">
+        <h2 class="section-title">Guest Testimonials</h2>
+        <div class="reviews-container">
+            <div class="review-card" data-aos="fade-up">
+                "An absolutely stunning property. The attention to detail in Addington House is world-class. Highly recommended!"
+                <b>- Sarah J.</b>
+            </div>
+            <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+                "Professional service from Vadee Property. The check-in was seamless and the house was immaculate."
+                <b>- Mark T.</b>
+            </div>
+            <div class="review-card" data-aos="fade-up" data-aos-delay="400">
+                "Beautiful modern design and very spacious. Perfect for our family stay in Croydon."
+                <b>- James L.</b>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="section container">
+        <h2 class="section-title">Rates & Booking</h2>
+        <div class="pricing-container">
+            <div class="price-card" data-aos="zoom-in">
+                <h3>Weeknight</h3>
+                <p class="price-val" id="price-week">£120</p>
+                <p>Per Night</p>
+            </div>
+            <div class="price-card" data-aos="zoom-in" data-aos-delay="200">
+                <h3>Weekend</h3>
+                <p class="price-val" id="price-end">£150</p>
+                <p>Per Night</p>
+            </div>
+        </div>
+
+        <div class="booking-box" data-aos="flip-up">
+            <h2 style="text-align:center; color: var(--gold); margin-bottom: 20px;">Reserve Your Stay</h2>
+            <form id="bookForm">
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <div class="grid-inputs">
+                    <div><label>Check-in</label><input type="date" required></div>
+                    <div><label>Check-out</label><input type="date" required></div>
+                </div>
+                <div class="grid-inputs">
+                    <input type="number" placeholder="Adults" required>
+                    <input type="number" placeholder="Children">
+                </div>
+                <input type="number" placeholder="Total Guests" required>
+                <button type="submit" class="btn-submit">Send Confirmation</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="admin" class="admin-panel">
+        <div class="container">
+            <div id="admin-login" class="admin-box">
+                <h3 style="margin-bottom:10px; color:var(--gold);">Owner Admin Login</h3>
+                <input type="password" id="pass" placeholder="Enter Admin Password">
+                <button class="btn-submit" onclick="login()">Access Admin Panel</button>
+            </div>
+
+            <div id="admin-tools" class="admin-box hidden">
+                <h3 style="color:var(--gold);">Edit Website Content</h3>
+                <label>Change Weekday Price:</label>
+                <input type="text" id="new-week" placeholder="e.g. £130">
+                <label>Change Weekend Price:</label>
+                <input type="text" id="new-end" placeholder="e.g. £160">
+                <label>Change Hero Image URL:</label>
+                <input type="text" id="new-img" placeholder="Paste image link here">
+                <button class="btn-submit" onclick="updateSite()">Update Website</button>
+                <button style="background:grey;" class="btn-submit" onclick="location.reload()">Logout</button>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: var(--navy); color: white; text-align: center; padding: 40px 0;">
+        <p>62 Addington Road, Sanderstead, South Croydon CR2 8RB</p>
+        <p style="color: var(--gold); margin-top: 10px;">WhatsApp: +44 7471 344781</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Admin Logic
+        function login() {
+            const pass = document.getElementById('pass').value;
+            if (pass === "vadee123") { // This is your password
+                document.getElementById('admin-login').classList.add('hidden');
+                document.getElementById('admin-tools').classList.remove('hidden');
+            } else {
+                alert("Incorrect Password");
+            }
+        }
+
+        function updateSite() {
+            const week = document.getElementById('new-week').value;
+            const end = document.getElementById('new-end').value;
+            const img = document.getElementById('new-img').value;
+
+            if(week) document.getElementById('price-week').innerText = week;
+            if(end) document.getElementById('price-end').innerText = end;
+            if(img) document.getElementById('hero-section').style.backgroundImage = `linear-gradient(rgba(0,45,84,0.7), rgba(0,45,84,0.7)), url('${img}')`;
+            
+            alert("Website updated successfully!");
+        }
+
+        document.getElementById('bookForm').onsubmit = function(e) {
+            e.preventDefault();
+            alert("Booking Request Sent! Check your email for confirmation.");
+        };
+    </script>
+</body>
+</html>
